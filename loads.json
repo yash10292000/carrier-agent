@@ -1,0 +1,30 @@
+[
+  {
+    "load_id":"L1001",
+    "origin":"Chicago, IL",
+    "destination":"Los Angeles, CA",
+    "pickup_datetime":"2025-10-01T08:00:00Z",
+    "delivery_datetime":"2025-10-03T20:00:00Z",
+    "equipment_type":"Dry Van",
+    "loadboard_rate_notes": 2500,
+    "weight": 20000,
+    "commodity_type":"General",
+    "num_of_pieces":1,
+    "miles":2000,
+    "dimensions":"53x8.5x9"
+  },
+  {
+    "load_id":"L1002",
+    "origin":"Atlanta, GA",
+    "destination":"Dallas, TX",
+    "pickup_datetime":"2025-10-05T09:00:00Z",
+    "delivery_datetime":"2025-10-06T18:00:00Z",
+    "equipment_type":"Reefer",
+    "loadboard_rate_notes": 1600,
+    "weight": 12000,
+    "commodity_type":"Food",
+    "num_of_pieces":10,
+    "miles":800,
+    "dimensions":"48x8.5x9"
+  }
+]
